@@ -4,7 +4,7 @@ An end-to-end **Retrieval-Augmented Generation (RAG)** web application that allo
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://rag-pdf-assistant-m4tde3pyww5q38jrxatesg.streamlit.app/)
 
-## Live Demo
+👉 Live Demo
 **[Try the RAG PDF Assistant App](https://rag-pdf-assistant-m4tde3pyww5q38jrxatesg.streamlit.app/)**
 
 ## Features
@@ -30,6 +30,21 @@ An end-to-end **Retrieval-Augmented Generation (RAG)** web application that allo
 ## Run Locally
 
 1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/Puneet-2220/RAG-PDF-Assistant.git](https://github.com/Puneet-2220/RAG-PDF-Assistant.git)
-   cd RAG-PDF-Assistant
+   `git clone https://github.com/Puneet-2220/RAG-PDF-Assistant.git`
+   `cd RAG-PDF-Assistant`
+
+2. **Install dependencies:**
+   `pip install -r requirements.txt`
+
+3. **Set your Gemini API Key:**
+   Create `.streamlit/secrets.toml` in the project root:
+   `GEMINI_API_KEY = "your_gemini_api_key_here"`
+
+4. **Run the app:**
+   `streamlit run app.py`
+
+## Author
+**Puneet Sharma**  
+BTech (Artificial Intelligence & Data Science) — Engineering College Bharatpur  
+- [GitHub](https://github.com/Puneet-2220)
+- [LinkedIn](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
