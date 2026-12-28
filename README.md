@@ -2,7 +2,7 @@
 
 Streamlit app for querying uploaded PDFs using Retrieval-Augmented Generation (RAG). Extracts text, indexes chunks in FAISS with sentence-transformers embeddings, and sends the top retrieved chunks to Gemini (`gemini-3.5-flash-lite`) so answers stay grounded in the document.
 
-[Live Demo](https://rag-pdf-assistant-m4tde3pyww5q38jrxatesg.streamlit.app/)
+-[Live Demo](https://rag-pdf-assistant-m4tde3pyww5q38jrxatesg.streamlit.app/)
 
 ## Setup
 ```bash
