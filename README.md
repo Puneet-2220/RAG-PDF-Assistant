@@ -20,5 +20,6 @@ streamlit run app.py
   
 ## Author
 **Puneet**  
-- [GitHub](https://github.com/Puneet-2220)
-- [Linkedin](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
+- GitHub: [Puneet-2220](https://github.com/Puneet-2220)
+- LinkedIn: [Mr-Puneet](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
+- Hugging Face: [TechPuneet2220](https://huggingface.co/TechPuneet2220)
