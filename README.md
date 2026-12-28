@@ -7,7 +7,7 @@ Streamlit app for querying uploaded PDFs using Retrieval-Augmented Generation (R
 ## Setup
 
 ```bash
-git clone [https://github.com/Puneet-2220/RAG-PDF-Assistant.git](https://github.com/Puneet-2220/RAG-PDF-Assistant.git)
+git clone https://github.com/Puneet-2220/RAG-PDF-Assistant.git
 cd RAG-PDF-Assistant
 pip install -r requirements.txt
 streamlit run app.py
