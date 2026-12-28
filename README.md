@@ -4,8 +4,13 @@ Streamlit app for querying uploaded PDFs using Retrieval-Augmented Generation (R
 
 [Live Demo](https://rag-pdf-assistant-m4tde3pyww5q38jrxatesg.streamlit.app/)
 
+## Notes
+- Pipeline: extracts PDF text with `pypdf`, splits it using `RecursiveCharacterTextSplitter` (`chunk_size=800`, `chunk_overlap=150`), embeds chunks with `all-MiniLM-L6-v2`, indexes them locally in FAISS (`faiss-cpu`), and retrieves the top 4 chunks per query.
+- App flow: answers strictly from the retrieved context via `gemini-3.5-flash-lite`, maintains chat history for follow-ups, and shows the exact source chunks in an expandable section under each reply.
+- Stack: Python, Streamlit, `pypdf`, `langchain-text-splitters`, `sentence-transformers`, `faiss-cpu`, `google-genai`.
+- Scanned or image-only PDFs won't index properly because `pypdf` only reads embedded text (no OCR).
+  
 ## Setup
-
 ```bash
 git clone https://github.com/Puneet-2220/RAG-PDF-Assistant.git
 cd RAG-PDF-Assistant
