@@ -47,4 +47,4 @@ An end-to-end **Retrieval-Augmented Generation (RAG)** web application that allo
 **Puneet Sharma**  
 BTech (Artificial Intelligence & Data Science) — Engineering College Bharatpur  
 - [GitHub](https://github.com/Puneet-2220)
-- [LinkedIn](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
+- [Linkedin](https://www.linkedin.com/in/mr-puneet-51a6bb220/)
